@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everyday Us</title>
+    <meta name="description" content="We don't need Valentine's Day to celebrate love. Ordinary days matter.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@300;400&family=Inter:wght@300;400;500&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- NAVIGATION BUBBLES -->
+    <nav class="nav-bubbles">
+        <button class="nav-bubble" data-target="landing" aria-label="Main">
+            <span class="bubble-text">Main</span>
+        </button>
+        <button class="nav-bubble" data-target="mini-game" aria-label="Our Game">
+            <span class="bubble-text">Our Game</span>
+        </button>
+        <button class="nav-bubble" data-target="memories" aria-label="Memories">
+            <span class="bubble-text">Memories</span>
+        </button>
+        <button class="nav-bubble" data-target="dark-secret" aria-label="Secrets">
+            <span class="bubble-text">Secrets</span>
+        </button>
+        <button class="nav-bubble" data-target="gift-unlock" aria-label="Gift">
+            <span class="bubble-text">Gift</span>
+        </button>
+    </nav>
+
+    <!-- SECTION 1: LANDING -->
+    <section id="landing" class="section-landing">
+        <div class="typing-container">
+            <p class="typing-text" id="line1">Valentine's Day is for people who need a reminder,</p>
+            <p class="typing-text" id="line2">but I'd much rather just keep flirting with you </p>
+            <p class="typing-text" id="line3">Every Other Day of the Year!!</p>
+        </div>
+
+        <div class="scroll-hint" id="scrollHint">
+            <span>Scroll</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- SECTION: HOW MUCH WE KNOW (MINI GAME) -->
+    <section id="mini-game" class="section-game unlocked">
+        <div class="game-container">
+            <h2 class="section-title">How much do you know about me?</h2>
+
+            <!-- Question 1: Multiple Choice -->
+            <div class="question-card active" id="q1">
+                <h2 class="question-title">What would I pick in the below?</h2>
+                <div class="options-container">
+                    <button class="option-btn" data-answer="Seasons Express" data-correct>Seasons Express</button>
+                    <button class="option-btn" data-answer="Paneer Dosa">Paneer Dosa</button>
+                    <button class="option-btn" data-answer="Honet Chilli chicken">Honet Chilli chicken</button>
+                </div>
+                <p class="feedback-text"></p>
+            </div>
+
+            <!-- Question 2: Multiple Choice -->
+            <div class="question-card" id="q2">
+                <h2 class="question-title">What is my Bike Model?</h2>
+                <div class="options-container">
+                    <button class="option-btn" data-answer="Himalayan 450" data-correct>Himalayan 450</button>
+                    <button class="option-btn" data-answer="Himalayan 411">Himalayan 411</button>
+                    <button class="option-btn" data-answer="Himalayan Scram">Himalayan Scram</button>
+                </div>
+                <p class="feedback-text"></p>
+            </div>
+
+            <!-- Question 3: Multiple Choice -->
+            <div class="question-card" id="q3">
+                <h2 class="question-title">What is my Fav biscuit?</h2>
+                <div class="options-container">
+                    <button class="option-btn" data-answer="Oreo">Oreo</button>
+                    <button class="option-btn" data-answer="JimJam">JimJam</button>
+                    <button class="option-btn" data-answer="Biscoff" data-correct>Biscoff</button>
+                </div>
+                <p class="feedback-text"></p>
+            </div>
+
+            <!-- Question 4: Tile Choice -->
+            <div class="question-card card-style" id="q4">
+                <h2 class="question-title">What would I pick?</h2>
+                <div class="cards-container">
+                    <div class="choice-card" data-choice="bike" data-correct>
+                        <h3>Bike ride With you</h3>
+                    </div>
+                    <div class="choice-card" data-choice="clubbing">
+                        <h3>Clubbing with you</h3>
+                    </div>
+                </div>
+                <div class="reveal-text"></div>
+            </div>
+
+            <!-- Question 5: Tile Choice -->
+            <div class="question-card card-style" id="q5">
+                <h2 class="question-title">Who is better?</h2>
+                <div class="cards-container">
+                    <div class="choice-card" data-choice="you">
+                        <h3>You</h3>
+                    </div>
+                    <div class="choice-card" data-choice="ankita" data-correct>
+                        <h3>ANKITA</h3>
+                    </div>
+                </div>
+                <div class="reveal-text"></div>
+            </div>
+
+            <!-- Question 6: Tile Choice (Final) -->
+            <div class="question-card card-style final" id="q6">
+                <h2 class="question-title">What would I pick?</h2>
+                <div class="cards-container">
+                    <div class="choice-card" data-choice="theater">
+                        <h3>Theater & mcd with you</h3>
+                    </div>
+                    <div class="choice-card" data-choice="netflix">
+                        <h3>Netflix & Biriyani with you</h3>
+                    </div>
+                </div>
+                <div class="reveal-text"></div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- SECTION: BEST MEMORIES (MOOD SWITCHER) -->
+    <section id="memories" class="section-memories">
+        <div class="memories-container">
+            <h2 class="section-title pretty-font">Things I remember about You and Us</h2>
+
+            <div class="tabs-container">
+                <button class="tab-btn active" data-tab="elegance">The Elegance</button>
+                <button class="tab-btn" data-tab="adventure">The Adventure</button>
+                <button class="tab-btn" data-tab="crazy">The Crazy</button>
+                <button class="tab-btn" data-tab="food">The Food</button>
+                <button class="tab-btn" data-tab="peace">The Peace</button>
+                <button class="tab-btn" data-tab="sassy">The Sassy</button>
+            </div>
+
+            <div class="memory-content active" id="elegance">
+                <img src="assets/Elegance.jpeg" alt="The Elegance" class="memory-photo">
+                <p class="memory-caption">The Elegance</p>
+            </div>
+
+            <div class="memory-content" id="adventure">
+                <img src="assets/Adventure.jpeg" alt="The Adventure" class="memory-photo">
+                <p class="memory-caption">The Adventure</p>
+            </div>
+
+            <div class="memory-content" id="crazy">
+                <img src="assets/Crazy.jpeg" alt="The Crazy" class="memory-photo">
+                <p class="memory-caption">The Crazy</p>
+            </div>
+
+            <div class="memory-content" id="food">
+                <img src="assets/Food.jpeg" alt="The Food" class="memory-photo">
+                <p class="memory-caption">The Food</p>
+            </div>
+
+            <div class="memory-content" id="peace">
+                <img src="assets/Peace.jpeg" alt="The Peace" class="memory-photo">
+                <p class="memory-caption">The Peace</p>
+            </div>
+
+            <div class="memory-content" id="sassy">
+                <img src="assets/Sassy.jpeg" alt="The Sassy" class="memory-photo">
+                <p class="memory-caption">The Sassy</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION: DARK SECRET (FLASHLIGHT) -->
+    <section id="dark-secret" class="section-dark-secret">
+        <div class="flashlight-container">
+            <div class="hidden-content">
+                <p>Some mornings, before I even check the time,</p>
+                <p>I end up scrolling to your photos… and</p>
+                <p>suddenly I'm wide awake for all the right reasons. 😉</p>
+            </div>
+            <div class="flashlight-mask"></div>
+        </div>
+    </section>
+
+    <!-- SECTION: GIFT UNLOCK & RIDDLE -->
+    <section id="gift-unlock" class="section-gift">
+        <div class="gift-container">
+            <p class="gift-prompt">Add the picture of yourself Smiling to unlock the Hint to your Next Gift</p>
+
+            <div class="upload-container">
+                <input type="file" id="giftUpload" accept="image/*" hidden>
+                <label for="giftUpload" class="upload-placeholder" id="uploadLabel">
+                    <svg width="60" height="60" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="1.5">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span>Click to upload</span>
+                </label>
+
+                <!-- 3D Card Flip -->
+                <div class="card-flip-wrapper" id="cardFlipWrapper">
+                    <div class="card-flip-inner" id="cardFlipInner">
+                        <div class="card-front">
+                            <img id="uploadedImage" alt="Gift">
+                        </div>
+                        <div class="card-back" id="cardBack">
+                            <p class="riddle-text"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="flirty-teaser" id="flirtyTeaser">There's a little secret hiding behind your smile… tap to flip and
+                find your next gift 💋</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
