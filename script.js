@@ -362,14 +362,24 @@ document.addEventListener('DOMContentLoaded', () => {
     const flashlightMask = document.querySelector('.flashlight-mask');
 
     if (darkSection && flashlightMask) {
-        darkSection.addEventListener('mousemove', (e) => {
+        const updateFlashlight = (clientX, clientY) => {
             const rect = darkSection.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
+            const x = clientX - rect.left;
+            const y = clientY - rect.top;
 
             flashlightMask.style.setProperty('--x', `${x}px`);
             flashlightMask.style.setProperty('--y', `${y}px`);
+        };
+
+        darkSection.addEventListener('mousemove', (e) => {
+            updateFlashlight(e.clientX, e.clientY);
         });
+
+        darkSection.addEventListener('touchmove', (e) => {
+            e.preventDefault();
+            const touch = e.touches[0];
+            updateFlashlight(touch.clientX, touch.clientY);
+        }, { passive: false });
     }
 
     // ========================================

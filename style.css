@@ -1191,25 +1191,203 @@ body.day-mode .floating-hero {
     }
 }
 
-/* Mobile: Horizontal at top */
+/* ========================================
+   MOBILE RESPONSIVE
+   ======================================== */
+
 @media (max-width: 768px) {
+
+    /* --- Navigation Bubbles: smaller, tucked at bottom --- */
     .nav-bubbles {
         top: auto;
-        bottom: 1.5rem;
+        bottom: 1rem;
         right: 50%;
         transform: translateX(50%);
         flex-direction: row;
-        gap: 1rem;
+        gap: 0.6rem;
+    }
+
+    .nav-bubble {
+        width: 35px;
+        height: 35px;
+        opacity: 0.7;
     }
 
     .bubble-text {
         display: none;
-        /* Hide labels on mobile */
     }
 
-    .nav-bubble {
-        width: 50px;
-        height: 50px;
+    /* --- Clear space for bottom nav on every section --- */
+    .section-landing,
+    .section-game,
+    .section-memories,
+    .section-dark-secret,
+    .section-gift,
+    .section-final {
+        padding-bottom: 6rem;
+    }
+
+    /* --- Landing Section --- */
+    .section-landing {
+        padding: 3rem 1.5rem 5rem;
+    }
+
+    .typing-text {
+        font-size: clamp(1rem, 4.5vw, 1.6rem);
+    }
+
+    .scroll-hint {
+        font-size: 0.7rem;
+        bottom: 5rem;
+    }
+
+    /* --- Game Section --- */
+    .section-game {
+        padding: 2.5rem 1rem 6rem;
+    }
+
+    .question-card {
+        min-height: auto;
+        padding-bottom: 4rem;
+    }
+
+    .question-title {
+        font-size: clamp(1.2rem, 5vw, 1.8rem);
+    }
+
+    .option-btn {
+        padding: 1rem 1.5rem;
+        font-size: 0.95rem;
+    }
+
+    .choice-card {
+        min-width: 100%;
+        padding: 1.2rem;
+    }
+
+    .cards-container {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    /* --- Memories Section --- */
+    .section-memories {
+        padding: 2.5rem 1rem 5rem;
+    }
+
+    .section-title {
+        font-size: clamp(1.3rem, 5vw, 2rem);
+        margin-bottom: 1.5rem;
+    }
+
+    .mood-tabs {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        justify-content: center;
+        gap: 0.3rem;
+        padding: 0.3rem 0.5rem;
+        scrollbar-width: none;
+        flex-wrap: nowrap;
+    }
+
+    .mood-tabs::-webkit-scrollbar {
+        display: none;
+    }
+
+    .tab-btn {
+        padding: 0.4rem 0.7rem;
+        font-size: 0.72rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .memory-photo {
+        max-width: 100%;
+    }
+
+    .memory-text {
+        font-size: 1rem;
+        padding: 0 0.5rem;
+    }
+
+    /* --- Dark Secret Section --- */
+    .section-dark-secret {
+        padding: 2.5rem 0 6rem;
+        cursor: default;
+    }
+
+    .hidden-content {
+        padding: 1.5rem 2rem;
+    }
+
+    .hidden-content p {
+        font-size: clamp(0.9rem, 3.2vw, 1.4rem);
+        max-width: 100%;
+        padding: 0 1rem;
+        word-wrap: break-word;
+    }
+
+    .flashlight-mask {
+        background: radial-gradient(circle 150px at var(--x, 50%) var(--y, 50%),
+                transparent 0%,
+                rgba(0, 0, 0, 0.95) 40%,
+                black 100%);
+    }
+
+    /* --- Gift Section --- */
+    .section-gift {
+        padding: 2.5rem 1rem 5rem;
+    }
+
+    .gift-prompt {
+        font-size: clamp(1.2rem, 4.5vw, 1.6rem);
+        padding: 0 0.5rem;
+    }
+
+    .upload-area {
+        padding: 2rem 1.5rem;
+    }
+
+    .card-flip-wrapper {
+        max-width: 100%;
+    }
+
+    .card-back {
+        padding: 1.5rem 1rem;
+    }
+
+    .riddle-text {
+        font-size: clamp(0.95rem, 2.5vw, 1.4rem);
+        line-height: 1.8;
+    }
+
+    .flirty-teaser {
+        font-size: clamp(1rem, 3vw, 1.3rem);
+    }
+
+    /* --- Final Section --- */
+    .section-final {
+        padding: 3rem 1.5rem 5rem;
+    }
+
+    .final-text {
+        font-size: clamp(1.2rem, 4.5vw, 1.8rem);
+    }
+
+    /* --- Story / Photo sections --- */
+    .photo-container.left,
+    .photo-container.right {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .story-photo {
+        max-width: 90%;
+    }
+
+    .story-text {
+        font-size: 1rem;
+        padding: 0 1rem;
     }
 }
 
